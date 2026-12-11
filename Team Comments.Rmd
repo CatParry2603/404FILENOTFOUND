@@ -36,6 +36,6 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## Overall
 
-Sadly, we didn't manage to get the Rmd to knit. The main issue seems to be that our files had data in a different format to yours and difficulties with line 223 transmute function. It would have been great to have a help file to explain what format our data needed to be in.
+Sadly, we didn't manage to get the Rmd to knit. The main issue seems to be that our files had data in a different format to yours and difficulties with line 223 transmute function. It would have been great to have a help file to explain what format our data needed to be in. Specifically, we would have loved to have seen any changes you made to your original dataset regarding variable names. Then we could follow along to make sure our dataset files have the same column names and bind then correctly.
 
 
