@@ -10,6 +10,9 @@ knitr::opts_chunk$set(echo = TRUE)
 
 ## What went well
 
+1. Analysis: Coefficients and Odds ratios well calculated. Would have been great to run them on a combined data set.
+2. Dplyr: Good use of dplyr for efficient coding.
+
 ## What could be improved
 
 1. A Read Me File: It would be great to have had a read me file to explain how to use and reproduce / replicate your data (e.g. explaining the need to move the relevant files into the folder, reminder to install the correct packages, etc)
@@ -17,3 +20,8 @@ knitr::opts_chunk$set(echo = TRUE)
 2. Gitignore: It would be great to have csv/xlsx in git ignore to prevent accidental uploads of data to git.
 3. Knit: The Rmd did not knit.
 4. Analysis: It appears you ran the initial research question only on one dataset. Our understanding was that we should run it on a combined dataset. 
+5. Small coding errors: `print()` function should be with a lower case r.
+
+## Some edits to the code that we made so that it would work for us
+
+1. We made some edits to the code so that it would work for us. For example, we changed the column names to match our data. This could have been an easier process if there was a help file.
